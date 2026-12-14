@@ -178,7 +178,7 @@ wheelctl diag test
 
 ## Documentation
 
-- **[API Documentation](https://effortlessmetrics.github.io/OpenRacing/)** - Generated rustdoc for all public interfaces
+- **[Build the API documentation locally](docs/DEVELOPMENT.md#3-documentation)**
 - [Development Guide](docs/DEVELOPMENT.md) - Setting up the development environment and contributing
 - [System Integration](docs/SYSTEM_INTEGRATION.md) - Integrating OpenRacing with racing games and hardware
 - [Architecture Decision Records](docs/adr/INDEX.md) - Design decisions and technical rationale
