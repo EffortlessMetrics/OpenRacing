@@ -6,10 +6,10 @@
 //! Architectural decisions for this crate are documented in `docs/adr/`.
 //! Key ADRs: [ADR-0001], [ADR-0004], [ADR-0006], [ADR-0007].
 //!
-//! [ADR-0001]: file:///h:/Code/Rust/OpenRacing/docs/adr/0001-ffb-mode-matrix.md
-//! [ADR-0004]: file:///h:/Code/Rust/OpenRacing/docs/adr/0004-rt-scheduling-architecture.md
-//! [ADR-0006]: file:///h:/Code/Rust/OpenRacing/docs/adr/0006-safety-interlocks.md
-//! [ADR-0007]: file:///h:/Code/Rust/OpenRacing/docs/adr/0007-multi-vendor-hid-protocol-architecture.md
+//! [ADR-0001]: https://github.com/EffortlessMetrics/OpenRacing/blob/main/docs/adr/0001-ffb-mode-matrix.md
+//! [ADR-0004]: https://github.com/EffortlessMetrics/OpenRacing/blob/main/docs/adr/0004-rt-scheduling-architecture.md
+//! [ADR-0006]: https://github.com/EffortlessMetrics/OpenRacing/blob/main/docs/adr/0006-safety-interlocks.md
+//! [ADR-0007]: https://github.com/EffortlessMetrics/OpenRacing/blob/main/docs/adr/0007-multi-vendor-hid-protocol-architecture.md
 
 #![deny(static_mut_refs)]
 #![deny(unused_must_use)]
